@@ -1,0 +1,385 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Adimulam's South India Adventure</title>
+  <style>
+    :root {
+      --bg: #f7f2ea;
+      --paper: #fffdf9;
+      --ink: #222222;
+      --muted: #6b6259;
+      --accent: #8a2d2d;
+      --accent2: #c28b36;
+      --line: #e5d9c8;
+      --shadow: 0 10px 25px rgba(0,0,0,0.08);
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: Georgia, "Times New Roman", serif;
+      background: linear-gradient(180deg, #efe4d6 0%, var(--bg) 100%);
+      color: var(--ink);
+      line-height: 1.6;
+    }
+    .wrap {
+      max-width: 900px;
+      margin: 0 auto;
+      padding: 16px;
+    }
+    .book {
+      background: var(--paper);
+      box-shadow: var(--shadow);
+      border-radius: 18px;
+      overflow: hidden;
+    }
+    .hero {
+      padding: 28px 22px 22px;
+      background: linear-gradient(135deg, rgba(138,45,45,.96), rgba(194,139,54,.92)), url('https://pplx-res.cloudinary.com/image/upload/pplx_search_images/88bc65ec8997be90bc8ec0f95997491a327c25f5.jpg') center/cover;
+      color: #fffaf3;
+    }
+    .eyebrow {
+      text-transform: uppercase;
+      letter-spacing: .16em;
+      font-size: 12px;
+      opacity: .9;
+    }
+    h1 {
+      margin: 8px 0 10px;
+      font-size: 34px;
+      line-height: 1.08;
+    }
+    .subtitle {
+      font-size: 17px;
+      max-width: 700px;
+    }
+    .section {
+      padding: 22px;
+      border-top: 1px solid var(--line);
+    }
+    h2 {
+      margin: 0 0 12px;
+      color: var(--accent);
+      font-size: 28px;
+      line-height: 1.15;
+    }
+    h3 {
+      margin: 18px 0 8px;
+      color: #4f241f;
+      font-size: 21px;
+    }
+    p { margin: 10px 0; }
+    .lead { font-size: 18px; color: #3b3028; }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 14px;
+      margin: 14px 0;
+    }
+    .card {
+      border: 1px solid var(--line);
+      border-radius: 14px;
+      padding: 14px;
+      background: #fffaf4;
+    }
+    .meta {
+      font-size: 14px;
+      color: var(--muted);
+    }
+    .img {
+      margin: 16px 0;
+      border-radius: 16px;
+      overflow: hidden;
+      box-shadow: var(--shadow);
+      background: #eee;
+    }
+    .img img {
+      display: block;
+      width: 100%;
+      height: auto;
+    }
+    .caption {
+      font-size: 13px;
+      color: var(--muted);
+      padding: 10px 12px;
+      background: #fff8f0;
+      border-top: 1px solid var(--line);
+    }
+    ul { margin: 8px 0 10px 20px; }
+    li { margin: 5px 0; }
+    .pill {
+      display: inline-block;
+      padding: 6px 10px;
+      border-radius: 999px;
+      background: #f6e6d0;
+      color: #7a4718;
+      font-size: 13px;
+      margin: 4px 6px 0 0;
+    }
+    .day {
+      background: linear-gradient(180deg, #fffdf9 0%, #fcf6ee 100%);
+    }
+    .temple-box {
+      border-left: 4px solid var(--accent2);
+      padding-left: 14px;
+      margin: 14px 0;
+    }
+    .footer {
+      padding: 20px 22px 28px;
+      color: var(--muted);
+      font-size: 13px;
+    }
+    @media (max-width: 700px) {
+      .wrap { padding: 0; }
+      .book { border-radius: 0; }
+      .hero { padding: 22px 16px 18px; }
+      .section { padding: 18px 16px; }
+      h1 { font-size: 28px; }
+      h2 { font-size: 24px; }
+      h3 { font-size: 19px; }
+      .lead { font-size: 16px; }
+      .grid { grid-template-columns: 1fr; }
+    }
+    @media print {
+      body { background: white; }
+      .wrap { max-width: 100%; padding: 0; }
+      .book { box-shadow: none; border-radius: 0; }
+      .section, .hero { break-inside: avoid; }
+      a { color: inherit; text-decoration: none; }
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <div class="book">
+      <section class="hero">
+        <div class="eyebrow">Temple Travel Booklet</div>
+        <h1>Adimulam's South India Adventure</h1>
+        <div class="subtitle">A richly illustrated, mobile-friendly family booklet following your booked route from Hyderabad to Trichy, onward through Srirangam, Rameshwaram, Madurai, Thanjavur, Chidambaram, Tiruvannamalai, Kanchipuram, and back via Chennai by Saturday, 1 August.</div>
+        <p class="meta">Based on the uploaded trip sheet and enhanced with temple highlights, route flow, and what to look for at each stop.</p>
+      </section>
+
+      <section class="section">
+        <h2>Route at a glance</h2>
+        <div class="grid">
+          <div class="card"><strong>24 Jul</strong><br>Hyderabad → Tiruchirappalli<br><span class="meta">Stay: SRM Hotel Tiruchirappalli</span></div>
+          <div class="card"><strong>25 Jul</strong><br>Srirangam, Jambukeshwar → Rameshwaram<br><span class="meta">Stay: Residency, Rameshwaram</span></div>
+          <div class="card"><strong>26 Jul</strong><br>Rameshwaram, Dhanushkodi → Madurai<br><span class="meta">Stay: GRT Regency Madurai</span></div>
+          <div class="card"><strong>27 Jul</strong><br>Madurai temples → Thanjavur<br><span class="meta">Stay: GRT Hotels & Resorts, Thanjavur</span></div>
+          <div class="card"><strong>28 Jul</strong><br>Brihadeeswarar, onward route planning<br><span class="meta">Stay: GRT Hotels & Resorts, Thanjavur</span></div>
+          <div class="card"><strong>29 Jul</strong><br>Chidambaram → Tiruvannamalai<br><span class="meta">Stay: Sparsa Tiruvannamalai</span></div>
+          <div class="card"><strong>30 Jul</strong><br>Arunachaleswarar, Ramana Ashram<br><span class="meta">Stay: Sparsa Tiruvannamalai</span></div>
+          <div class="card"><strong>31 Jul</strong><br>Optional giri pradakshina → Kanchipuram<br><span class="meta">Stay: GRT Hotels & Resorts, Kanchipuram</span></div>
+          <div class="card"><strong>1 Aug</strong><br>Kanchipuram temples → Chennai → Hyderabad<br><span class="meta">Trip ends Saturday</span></div>
+        </div>
+      </section>
+
+      <section class="section day">
+        <h2>Day 1 – Friday, 24 July</h2>
+        <h3>Hyderabad to Tiruchirappalli</h3>
+        <p class="lead">The journey opens with a flight from Hyderabad into the Cauvery belt of Tamil Nadu, where temple towns begin to gather around riverbanks, stone corridors, and ancient legends.</p>
+        <div class="card">
+          <strong>Stay</strong><br>
+          SRM Hotel Tiruchirappalli<br>
+          <span class="meta">Your first base before the Srirangam and Thiruvanaikaval circuit.</span>
+        </div>
+      </section>
+
+      <section class="section day">
+        <h2>Day 2 – Saturday, 25 July</h2>
+        <h3>Srirangam and Jambukeshwar, then onward to Rameshwaram</h3>
+        <div class="img"><img src="https://pplx-res.cloudinary.com/image/upload/pplx_search_images/36d82e600108309fb17de254cc1263e048b11183.jpg" alt="Srirangam Temple"><div class="caption">Sri Ranganathaswamy Temple, Srirangam.</div></div>
+        <div class="temple-box">
+          <h3>Sri Ranganathaswamy Temple, Srirangam</h3>
+          <p>Set on an island formed by the Cauvery, Srirangam feels less like a single shrine and more like a sacred city enclosed within walls. It is widely described as one of the largest functioning Hindu temple complexes in the world, known for its seven enclosures, monumental gateways, and the reclining form of Lord Ranganatha.</p>
+          <div class="pill">Approx. 156 acres</div><div class="pill">7 prakarams</div><div class="pill">21 gopurams</div>
+          <ul>
+            <li><strong>Do not miss:</strong> the Rajagopuram, the layered prakarams, and the sanctum of Lord Ranganatha.</li>
+            <li><strong>Look for:</strong> how the temple transitions from bustling outer streets to increasingly sacred inner spaces.</li>
+          </ul>
+        </div>
+        <div class="temple-box">
+          <h3>Jambukeshwar Temple, Thiruvanaikaval</h3>
+          <p>This is one of the Pancha Bhoota temples and represents water. The heart of the temple is the sanctum where a perennial spring keeps the space around the Lingam naturally moist, giving the symbolism an immediate, physical presence.</p>
+          <ul>
+            <li><strong>Do not miss:</strong> the water-fed sanctum and the quieter inner prakarams.</li>
+            <li><strong>Look for:</strong> the contrast between Srirangam’s scale and Jambukeshwar’s elemental stillness.</li>
+          </ul>
+        </div>
+        <div class="card"><strong>Road journey</strong><br>Trichy → Rameshwaram: about 235 km, usually 5–6 hours by road.</div>
+        <div class="card"><strong>Stay</strong><br>Residency, Rameshwaram</div>
+      </section>
+
+      <section class="section day">
+        <h2>Day 3 – Sunday, 26 July</h2>
+        <h3>Rameshwaram and Dhanushkodi, then to Madurai</h3>
+        <div class="grid">
+          <div class="img"><img src="https://pplx-res.cloudinary.com/image/upload/pplx_search_images/028feb22fa588e315649451a39a3b106daa6c89f.jpg" alt="Ramanathaswamy Temple corridor"><div class="caption">The famous corridor of Ramanathaswamy Temple.</div></div>
+          <div class="img"><img src="https://pplx-res.cloudinary.com/image/upload/pplx_search_images/9a415a704bfb016752d3c94ce9fbf9e2450725a7.jpg" alt="Dhanushkodi ruins"><div class="caption">The haunting seaside ruins of Dhanushkodi.</div></div>
+        </div>
+        <div class="temple-box">
+          <h3>Ramanathaswamy Temple, Rameshwaram</h3>
+          <p>Rameshwaram brings the journey to the ocean. The temple is one of the most sacred Shiva shrines in India, revered as a Jyotirlinga and linked deeply with the Ramayana tradition. Its long pillared corridors create a sense of rhythm and procession unlike almost any other temple in the country.</p>
+          <ul>
+            <li><strong>Do not miss:</strong> Agni Theertham by the sea, the long corridor, and the sequence of sacred wells.</li>
+            <li><strong>Look for:</strong> the changing color and perspective down the endless corridor lines.</li>
+          </ul>
+        </div>
+        <div class="temple-box">
+          <h3>Dhanushkodi</h3>
+          <p>Dhanushkodi is not a temple stop, but it gives the itinerary one of its most dramatic landscapes. The ruined town, open sands, and the meeting of waters make it a memorable pause before turning inland again.</p>
+          <ul>
+            <li><strong>Do not miss:</strong> the ruined church area and the shoreline views.</li>
+          </ul>
+        </div>
+        <div class="card"><strong>Road journey</strong><br>Rameshwaram → Madurai: about 170–180 km, usually 3.5–4 hours.</div>
+        <div class="card"><strong>Stay</strong><br>GRT Regency Madurai</div>
+      </section>
+
+      <section class="section day">
+        <h2>Day 4 – Monday, 27 July</h2>
+        <h3>Madurai temples, then onward to Thanjavur</h3>
+        <div class="grid">
+          <div class="img"><img src="https://pplx-res.cloudinary.com/image/upload/pplx_search_images/3967cba7d964b3371d39f61a8bdd260a61c65841.jpg" alt="Meenakshi Temple"><div class="caption">The sculpted towers of Meenakshi Amman Temple.</div></div>
+          <div class="img"><img src="https://pplx-res.cloudinary.com/image/upload/pplx_search_images/7d76126b3f4d8992e144251128201130ba51e589.jpg" alt="Thiruparankundram"><div class="caption">Thiruparankundram Murugan Temple, one of the six abodes of Murugan.</div></div>
+        </div>
+        <div class="temple-box">
+          <h3>Meenakshi Amman Temple, Madurai</h3>
+          <p>Madurai is a city built around a temple, and Meenakshi Amman Temple is its luminous center. The complex is celebrated for its sculpted towers, ceremonial halls, sacred tank, and its living role in the spiritual and civic life of the city.</p>
+          <ul>
+            <li><strong>Do not miss:</strong> the gopurams, the thousand-pillared hall, and the temple tank.</li>
+            <li><strong>Look for:</strong> the density of color, sculpture, and narrative scenes across the towers.</li>
+          </ul>
+        </div>
+        <div class="temple-box">
+          <h3>Thiruparankundram Murugan Temple</h3>
+          <p>Thiruparankundram is one of the six sacred abodes of Lord Murugan and is especially revered as the place associated with Murugan’s divine marriage to Deivanai after victory in battle. The temple’s rock-cut nature and hill setting give it a dramatic, ancient quality.</p>
+          <ul>
+            <li><strong>Do not miss:</strong> the cave-like sanctum and the hill-backed temple architecture.</li>
+          </ul>
+        </div>
+        <div class="img"><img src="https://pplx-res.cloudinary.com/image/upload/pplx_search_images/f317ecfe46f71a858250cc9abd2e9484129445f8.jpg" alt="Pazhamudircholai"><div class="caption">Pazhamudircholai Murugan Temple, another of the Arupadai Veedu.</div></div>
+        <div class="temple-box">
+          <h3>Pazhamudircholai Murugan Temple</h3>
+          <p>Pazhamudircholai is another of Murugan’s six sacred abodes, set amid the green slopes near Madurai. It carries a different mood from Thiruparankundram: less rock-cut monumentality, more hill-shrine serenity and lush surroundings.</p>
+          <ul>
+            <li><strong>Do not miss:</strong> the hill approach, the sanctum, and the natural setting around the shrine.</li>
+          </ul>
+        </div>
+        <div class="card"><strong>Road journey</strong><br>Madurai → Thanjavur: about 190–200 km, usually 4–5 hours.</div>
+        <div class="card"><strong>Stay</strong><br>GRT Hotels & Resorts, Thanjavur</div>
+      </section>
+
+      <section class="section day">
+        <h2>Day 5 – Tuesday, 28 July</h2>
+        <h3>Brihadeeswarar Temple and the Chola stone legacy</h3>
+        <div class="img"><img src="https://pplx-res.cloudinary.com/image/upload/pplx_search_images/5869240e1e91ef9baae2f1fb61807b7b9577ca72.jpg" alt="Brihadeeswarar Temple"><div class="caption">Brihadeeswarar Temple, Thanjavur.</div></div>
+        <div class="temple-box">
+          <h3>Brihadeeswarar Temple, Thanjavur</h3>
+          <p>This is the monumental heart of the Chola world. Built by Raja Raja Chola I, the temple is a triumph of geometry, mass, inscription, and sacred planning. Unlike the painted exuberance of some later temple towns, Brihadeeswarar stuns through proportion, granite, and composure.</p>
+          <ul>
+            <li><strong>Do not miss:</strong> the towering vimana, the massive Nandi, and the inscription panels.</li>
+            <li><strong>Look for:</strong> the shift from richly painted temple culture to a more austere stone grandeur.</li>
+          </ul>
+        </div>
+        <div class="card"><strong>Stay</strong><br>GRT Hotels & Resorts, Thanjavur</div>
+      </section>
+
+      <section class="section day">
+        <h2>Day 6 – Wednesday, 29 July</h2>
+        <h3>Chidambaram, then onward to Tiruvannamalai</h3>
+        <div class="img"><img src="https://upload.wikimedia.org/wikipedia/commons/4/44/Le_temple_de_Shiva_Nataraja_%28Chidambaram%2C_Inde%29_%2814037020332%29.jpg" alt="Chidambaram Temple"><div class="caption">Thillai Nataraja Temple, Chidambaram.</div></div>
+        <div class="temple-box">
+          <h3>Thillai Nataraja Temple, Chidambaram</h3>
+          <p>In Chidambaram, Shiva is worshipped as Nataraja, the cosmic dancer. The temple’s power lies not just in architecture, but in concept: movement, rhythm, and the mystery of the unseen divine, expressed through the Chidambara Rahasyam.</p>
+          <ul>
+            <li><strong>Do not miss:</strong> the Nataraja sanctum, the golden roof, and the temple tank.</li>
+            <li><strong>Look for:</strong> the philosophical dimension of the temple, where empty space itself becomes sacred.</li>
+          </ul>
+        </div>
+        <div class="card"><strong>Road journey</strong><br>Chidambaram → Tiruvannamalai: about 145 km, usually 3–3.5 hours.</div>
+        <div class="card"><strong>Stay</strong><br>Sparsa Tiruvannamalai</div>
+      </section>
+
+      <section class="section day">
+        <h2>Day 7 – Thursday, 30 July</h2>
+        <h3>Arunachaleswarar Temple and Sri Ramana Ashram</h3>
+        <div class="grid">
+          <div class="img"><img src="https://pplx-res.cloudinary.com/image/upload/pplx_search_images/a07e4dc566ea6225f57d6bf4a7d2ee7fedd657b8.jpg" alt="Arunachaleswarar Temple"><div class="caption">Arunachaleswarar Temple with Arunachala in the background.</div></div>
+          <div class="img"><img src="https://pplx-res.cloudinary.com/image/upload/pplx_search_images/fbce117d89411bd36c0a9e92770b8001b9444b2b.jpg" alt="Ramana Ashram"><div class="caption">Entrance to Sri Ramana Ashram, Tiruvannamalai.</div></div>
+        </div>
+        <div class="temple-box">
+          <h3>Arunachaleswarar Temple</h3>
+          <p>This great temple represents the fire element among the Pancha Bhoota shrines, but its deepest symbol is the sacred hill itself. In Tiruvannamalai, the temple and mountain are inseparable, each making the other more meaningful.</p>
+          <ul>
+            <li><strong>Do not miss:</strong> the main gopuram, the tank, and views that frame the temple against Arunachala.</li>
+          </ul>
+        </div>
+        <div class="temple-box">
+          <h3>Sri Ramana Ashram</h3>
+          <p>After the scale and sacred intensity of the temple, Ramana Ashram offers a change of register: stillness, inquiry, and simplicity. It is one of the most serene spaces on the entire route.</p>
+          <ul>
+            <li><strong>Do not miss:</strong> the meditation hall, the samadhi area, and the peaceful grounds.</li>
+          </ul>
+        </div>
+        <div class="card"><strong>Stay</strong><br>Sparsa Tiruvannamalai</div>
+      </section>
+
+      <section class="section day">
+        <h2>Day 8 – Friday, 31 July</h2>
+        <h3>Optional giri pradakshina, then to Kanchipuram</h3>
+        <p class="lead">If undertaken, the 14 km giri pradakshina around Arunachala adds a deeply traditional rhythm to the trip before the route turns north toward Kanchipuram, the city of silk, Shiva, and Shakti.</p>
+        <div class="card"><strong>Road journey</strong><br>Tiruvannamalai → Kanchipuram: about 190–200 km, usually 4–5 hours.</div>
+        <div class="card"><strong>Stay</strong><br>GRT Hotels & Resorts, Kanchipuram</div>
+      </section>
+
+      <section class="section day">
+        <h2>Day 9 – Saturday, 1 August</h2>
+        <h3>Kanchipuram temples, then onward to Chennai and Hyderabad</h3>
+        <div class="grid">
+          <div class="img"><img src="https://pplx-res.cloudinary.com/image/upload/pplx_search_images/b579d97959553ee00e17dc7ee3f100ce701954bd.jpg" alt="Ekambareswarar Temple"><div class="caption">Ekambareswarar Temple, Kanchipuram.</div></div>
+          <div class="img"><img src="https://upload.wikimedia.org/wikipedia/commons/9/90/Kanchipuram.in_Kamakshi-Amman_Temple_-_panoramio_-_SINHA_%28cropped%29.jpg" alt="Kamakshi Temple"><div class="caption">Kamakshi Amman Temple, Kanchipuram.</div></div>
+        </div>
+        <div class="temple-box">
+          <h3>Ekambareswarar Temple</h3>
+          <p>Ekambareswarar represents earth among the Pancha Bhoota temples and brings the itinerary full circle from water, sea, and fire to grounded stillness. Its large campus, corridors, and sacred mango tree hold together nature symbolism and stone architecture beautifully.</p>
+          <ul>
+            <li><strong>Do not miss:</strong> the sacred mango tree courtyard and the long corridors.</li>
+          </ul>
+        </div>
+        <div class="temple-box">
+          <h3>Kamakshi Amman Temple</h3>
+          <p>Kamakshi gives Kanchipuram its Shakta heart. The temple is one of the city’s major spiritual centers and serves as a graceful counterpoint to the more expansive Shaiva compounds nearby.</p>
+          <ul>
+            <li><strong>Do not miss:</strong> the main sanctum and inner prakarams.</li>
+          </ul>
+        </div>
+        <div class="card"><strong>Route close</strong><br>Kanchipuram → Chennai: about 75–80 km, then flight onward to Hyderabad. The trip closes on Saturday, 1 August.</div>
+      </section>
+
+      <section class="section">
+        <h2>Quick temple checklist</h2>
+        <div class="grid">
+          <div class="card"><strong>Srirangam</strong><br>Rajagopuram, reclining Ranganatha, inner prakarams.</div>
+          <div class="card"><strong>Jambukeshwar</strong><br>Water-fed sanctum, inner shrines, calm courtyards.</div>
+          <div class="card"><strong>Rameshwaram</strong><br>Agni Theertham, sacred wells, long corridor.</div>
+          <div class="card"><strong>Meenakshi</strong><br>Gopurams, thousand-pillared hall, temple tank.</div>
+          <div class="card"><strong>Thiruparankundram</strong><br>Rock-cut sanctum, hill setting, Murugan marriage legend.</div>
+          <div class="card"><strong>Pazhamudircholai</strong><br>Hill shrine, Murugan sanctum, natural surroundings.</div>
+          <div class="card"><strong>Brihadeeswarar</strong><br>Vimana, Nandi, inscriptions.</div>
+          <div class="card"><strong>Chidambaram</strong><br>Nataraja sanctum, golden roof, temple tank.</div>
+          <div class="card"><strong>Arunachaleswarar</strong><br>Main gopuram, tank, hill views.</div>
+          <div class="card"><strong>Ramana Ashram</strong><br>Meditation hall, samadhi, peaceful grounds.</div>
+          <div class="card"><strong>Ekambareswarar</strong><br>Long corridors, mango tree, earth symbolism.</div>
+          <div class="card"><strong>Kamakshi</strong><br>Main sanctum, Devi worship focus, inner prakarams.</div>
+        </div>
+      </section>
+
+      <section class="footer">
+        Prepared as a mobile-friendly printable booklet based on the uploaded itinerary sheet, with the Sunday optional day omitted so the trip concludes on Saturday, 1 August.
+      </section>
+    </div>
+  </div>
+</body>
+</html>
